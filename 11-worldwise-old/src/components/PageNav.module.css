@@ -1,0 +1,18 @@
+.nav {
+  background-color: orangered;
+}
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  text-decoration: none;
+}
+
+/* this is the global class which we can use direct without importing to compoment className="test" */
+:global(.test) {
+  background-color: red;
+}
+
+.nav :global(.active) {
+  background-color: green;
+}
